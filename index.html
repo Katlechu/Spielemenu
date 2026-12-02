@@ -73,6 +73,79 @@ input{font-size:16px;padding:10px;border-radius:8px;border:0;width:46%;margin:4p
 @keyframes sheen{0%,55%{left:-60%}100%{left:140%}}
 @keyframes float{0%,100%{transform:perspective(800px) rotateX(5deg) translateY(0)}50%{transform:perspective(800px) rotateX(5deg) translateY(-3px)}}
 
+.mmsub{opacity:.85;max-width:min(440px,92vw);margin:0 0 8px;line-height:1.35;font-size:14px}
+.mmsec{margin:10px 0 4px;font-weight:700;font-size:15px}
+.mmLv{display:flex;align-items:center;gap:10px;width:min(440px,92vw);margin:5px 0;padding:10px 12px;border:2px solid #4b7aa3;background:#2c4a66;border-radius:14px;text-align:left}
+.mmLv.sel{border-color:#ffd200;background:linear-gradient(135deg,#3a4f7a,#5b3a7a);box-shadow:0 0 14px #ffd20055}
+.mmE{font-size:34px}.mmT{flex:1}.mmT b{display:block;font-size:17px}.mmT small{opacity:.8;font-size:12.5px;line-height:1.3;display:block}.mmHS{font-size:12px;opacity:.85;white-space:nowrap}
+#mmModes{display:flex;gap:6px;width:min(440px,94vw)}
+.mmM{flex:1;margin:0;padding:8px 4px;min-width:0;font-size:15px;background:#2c4a66;color:#fff;border:2px solid #4b7aa3;line-height:1.2}
+.mmM small{display:block;font-size:11px;font-weight:400;opacity:.85}
+.mmM.sel{background:#f5a623;color:#000;border-color:#f5a623}
+#mmChips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;width:min(440px,94vw)}
+.mmChip{min-width:54px;min-height:40px;margin:0;padding:6px 8px;font-size:15px;background:#2c4a66;color:#fff;border:2px solid #4b7aa3}
+.mmChip.sel{background:#7cff4a;color:#000;border-color:#7cff4a}
+#mmTabsInfo{font-size:12.5px;opacity:.8;margin:6px 0}
+#mmNames input{width:44%}
+.mmrules{font-size:12.5px;opacity:.8;max-width:min(440px,92vw);line-height:1.4;margin:8px 0;text-align:left}
+#mm{justify-content:flex-start;padding-top:calc(env(safe-area-inset-top) + 8px);background:linear-gradient(160deg,#2a1b5a,#1d4f7a)}
+#mmTop{display:flex;align-items:center;justify-content:space-between;width:min(480px,94vw)}
+#mmTop button{min-width:48px;min-height:44px;margin:0;padding:6px 10px;font-size:20px;background:#ffffff22;color:#fff}
+#mmScore{font-size:46px;font-weight:900;color:#ffd200;text-shadow:0 3px 0 #0006;line-height:1}
+#mmInfo{font-size:13px;opacity:.9;margin:4px 0;min-height:18px;max-width:min(480px,94vw)}
+#mmTrack{position:relative;width:min(480px,94vw);height:34px;background:#0004;border-radius:17px;margin:4px 0;overflow:hidden}
+#mmRun{position:absolute;top:2px;left:0;font-size:24px;font-style:normal;transition:left .5s}
+#mmTrack b{position:absolute;right:8px;top:4px;font-size:22px}
+#mmBub{display:flex;align-items:center;gap:10px;width:min(480px,94vw);margin:4px 0;min-height:56px}
+#mmMas{font-size:48px;display:inline-block}
+.bounce{animation:bounce .5s}.shake{animation:shake .5s}
+#mmSay{flex:1;text-align:left;background:#fff;color:#222;border-radius:14px;padding:8px 12px;font-weight:700;font-size:15px;min-height:38px}
+#mmQ{font-size:clamp(34px,11vw,54px);font-weight:900;margin:6px 0;letter-spacing:1px}
+#mmQ.okk{color:#7cff4a}#mmQ.bad{color:#ff7a70}
+#mmBarW{width:min(480px,94vw);height:14px;background:#0005;border-radius:7px;overflow:hidden;border:2px solid #fff3}
+#mmBarW.frz{border-color:#4dd0ff;box-shadow:0 0 10px #4dd0ff}
+#mmBar{display:block;height:100%;width:100%}
+#mmPop{position:fixed;left:50%;top:38%;transform:translateX(-50%);font-size:44px;font-weight:900;pointer-events:none;opacity:0;z-index:310;text-shadow:0 3px 0 #000a}
+#mmPop.pg{color:#7cff4a;animation:pop 1s ease-out}#mmPop.pb{color:#ff5a4d;animation:pop 1s ease-out}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,20px) scale(.6)}20%{opacity:1;transform:translate(-50%,0) scale(1.2)}100%{opacity:0;transform:translate(-50%,-70px) scale(1)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}30%{transform:translateY(-18px) scale(1.2)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+#mmAns{width:min(480px,94vw);margin-top:10px}
+.mmGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mmc{margin:0;min-height:64px;font-size:28px;font-weight:900;background:#fff;color:#223;border:3px solid #ffd200;border-radius:16px}
+.mmc.good{background:#2ecc71;color:#fff;border-color:#fff}.mmc.bad{background:#e74c3c;color:#fff}.mmc.gone{opacity:.15}
+#mmIn{font-size:38px;font-weight:900;background:#fff;color:#222;border-radius:14px;min-height:56px;line-height:56px;margin-bottom:8px;letter-spacing:3px}
+#mmIn.ph{color:#999}#mmIn.okk{background:#2ecc71;color:#fff}#mmIn.bad{background:#e74c3c;color:#fff;font-size:30px}
+.mmpad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mmk{margin:0;min-width:0;min-height:min(11vh,54px);font-size:26px;font-weight:900;background:#fff;color:#223;border-radius:14px;box-shadow:0 3px 0 #0005}
+.mmk.ok{background:#2ecc71;color:#fff}
+#mmJk{display:flex;gap:8px;margin-top:8px;width:min(480px,94vw)}
+#mmJk button{flex:1;margin:0;min-width:0;font-size:14px;min-height:42px;padding:6px;background:#ffffff22;color:#fff;border:2px solid #ffffff55}
+#mmJk button:disabled{opacity:.4}
+.mmBig{font-size:54px;font-weight:900;color:#ffd200;margin-top:8px}.mmBig small{font-size:20px;color:#fff}
+.mmStars{font-size:38px;letter-spacing:4px}
+.mmRec{font-size:22px;font-weight:900;color:#7cff4a;animation:bounce 1s infinite}
+.mmTxt{font-size:17px;margin:6px 0 10px}
+.mmRow{display:flex;justify-content:space-between;align-items:center;gap:12px;width:min(420px,92vw);background:#0004;border-radius:10px;padding:8px 12px;margin:4px 0;flex-wrap:wrap;text-align:left}
+.mmRow small{width:100%;opacity:.8}
+.mmWr{max-width:min(420px,92vw);font-size:14px;line-height:1.6;background:#0004;border-radius:10px;padding:8px 12px;margin:8px 0}
+
+@media (orientation:landscape) and (max-height:520px){
+ #mm{padding-top:calc(env(safe-area-inset-top) + 4px);padding-bottom:calc(env(safe-area-inset-bottom) + 4px)}
+ #mmTrack{display:none}
+ #mmBub{min-height:0;margin:0}#mmMas{font-size:30px}#mmSay{font-size:13px;padding:4px 8px;min-height:0}
+ #mmQ{font-size:34px;margin:2px 0}
+ #mmScore{font-size:30px}
+ #mmTop button{min-height:34px;padding:2px 10px}
+ #mmInfo{margin:2px 0;min-height:0}
+ #mmAns{margin-top:6px}
+ .mmpad{grid-template-columns:repeat(6,1fr);gap:6px}.mmk{min-height:42px;font-size:22px}
+ #mmIn{min-height:40px;line-height:40px;font-size:30px;margin-bottom:6px}
+ .mmGrid{gap:6px}.mmc{min-height:46px;font-size:24px}
+ #mmJk{margin-top:4px}#mmJk button{min-height:34px}
+ .mmLv{padding:6px 10px}.mmE{font-size:26px}
+}
+
 :root{--sq:44px}
 #chess{padding:0}
 #chWrap{position:absolute;left:calc(env(safe-area-inset-left) + 8px);right:calc(env(safe-area-inset-right) + 8px);top:calc(env(safe-area-inset-top) + 8px);bottom:calc(env(safe-area-inset-bottom) + 8px);
@@ -144,9 +217,36 @@ input{font-size:16px;padding:10px;border-radius:8px;border:0;width:46%;margin:4p
 <h1 class="mt">DANIELS</h1><div class="ms">Spielewelt</div><div class="flag"></div>
 <p style="opacity:.8;margin:0 0 6px">Wähle ein Spiel</p>
 <div class="tile" id="tCar"><b>🚗 Road Tycoon</b><small>Fahre durch die Welt, verdiene Geld, kaufe Autos und übernachte im Hotel. Vorsicht: Zombie-Autos rauben dein Geld! Sammelst du Geld, blinken sie – dann kannst du sie rammen. Gas doppelt antippen = 100 % halten, ⇄ = Lenkung invertieren.</small></div>
+<div class="tile" id="tMM"><b>🔢 Mal-Meister</b><small>Das kleine 1×1 als Punkte-Rennen: Je schneller die richtige Antwort, desto mehr Punkte – Fehler kosten Punkte. 4 Stufen, Blitz-Modus, Duell für 2 Spieler, Joker und Reihen-Training.</small></div>
 <div class="tile" id="tQuiz"><b>🧠 Quiz für 2 Spieler</b><small>Abwechselnd Fragen beantworten. Wer zuerst 20 Punkte hat, gewinnt. Mit aktuellen Themen und Live-Fragen aus dem Internet – bei jeder Runde neu gemischt.</small></div>
 <div class="tile" id="tChess"><b>♟️ Schach</b><small>Komplettes Schach mit allen Regeln: gegen den Computer, online gegen andere Spieler oder zu zweit an einem Gerät.</small></div>
 <div class="tile off"><b>➕ Weitere Spiele</b><small>Folgen später.</small></div></div>
+
+<div class="ov scr" id="mmMenu"><h2>🔢 Mal-Meister</h2>
+<p class="mmsub">Je schneller die richtige Antwort, desto mehr Punkte – falsche Antworten kosten Punkte!</p>
+<div id="mmLvs"></div>
+<div class="mmsec">Spielart</div><div id="mmModes"></div>
+<div id="mmNames" style="display:none"><input id="mm1" maxlength="12" placeholder="Name Spieler 1"><input id="mm2" maxlength="12" placeholder="Name Spieler 2"></div>
+<div class="mmsec">Nur bestimmte Reihen üben (optional)</div><div id="mmChips"></div><div id="mmTabsInfo"></div>
+<button id="mmGo" style="font-size:22px;min-width:200px">▶ Los geht’s!</button>
+<div class="mmrules"><b>So zählen die Punkte:</b> Basis je Stufe (10 / 15 / 20 / 30) × Tempo-Bonus (bis ×3, je schneller desto mehr) × Serien-Bonus (alle 3 Treffer in Folge +25 %, bis ×2). Falsche Antwort oder Zeit abgelaufen: −60 % der Basis. Joker (❄️ Zeit-Stopp, ✂️ 50:50 / 💡 Tipp) halbieren die Punkte dieser Aufgabe.</div>
+<button id="mmBack" style="background:#555;color:#fff">Zurück</button></div>
+
+<div class="ov scr" id="mm">
+<div id="mmTop"><button id="mmX">✕</button><div id="mmScore">0</div><button id="mmSnd">🔊</button></div>
+<div id="mmInfo"></div>
+<div id="mmTrack"><i id="mmRun">🐣</i><b>🏁</b></div>
+<div id="mmBub"><span id="mmMas">🤔</span><span id="mmSay"></span></div>
+<div id="mmQ"></div>
+<div id="mmBarW"><i id="mmBar"></i></div>
+<div id="mmPop"></div>
+<div id="mmAns"></div>
+<div id="mmJk"><button id="mmJ1">❄️</button><button id="mmJ2">✂️</button></div>
+</div>
+
+<div class="ov scr" id="mmEnd"><h2>🎉 Geschafft!</h2><div id="mmEndBody"></div>
+<button id="mmAgain">🔁 Nochmal</button><button id="mmFix" style="background:#7cff4a">🎯 Fehler üben</button>
+<button id="mmChg" style="background:#2c4a66;color:#fff">⚙️ Stufe / Modus ändern</button><button id="mmHome" style="background:#555;color:#fff">Hauptmenü</button></div>
 
 <div class="ov scr" id="catMenu"><h2>🧠 Quiz – Bereich wählen</h2>
 <div><input id="n1" maxlength="12" placeholder="Name Spieler 1"><input id="n2" maxlength="12" placeholder="Name Spieler 2"></div>
@@ -457,8 +557,9 @@ let _lte=0;document.addEventListener('touchend',e=>{const n=Date.now(),t=e.targe
 document.addEventListener('dblclick',e=>e.preventDefault(),{passive:false});
 function tap(el,fn){let t=0;const h=e=>{const n=Date.now();if(n-t<400)return;t=n;if(e.cancelable)e.preventDefault();fn(e)};
  el.addEventListener('pointerup',h);el.addEventListener('touchend',h,{passive:false});el.addEventListener('click',h)}
+function fast(el,fn){let t=0;el.addEventListener('pointerup',e=>{const n=performance.now();if(n-t<60)return;t=n;if(e.cancelable)e.preventDefault();fn(e)});el.addEventListener('touchend',e=>{if(e.cancelable)e.preventDefault()},{passive:false})}
 let msgT=0;function msg(s,ms=2500){const m=$('msg');m.textContent=s;m.style.display='block';clearTimeout(msgT);msgT=setTimeout(()=>m.style.display='none',ms)}
-const SCREENS=['mainMenu','catMenu','quiz','win','chMenu','chCpu','chNet','chess'];
+const SCREENS=['mainMenu','catMenu','quiz','win','chMenu','chCpu','chNet','chess','mmMenu','mm','mmEnd'];
 function hideScreens(){SCREENS.forEach(i=>$(i).style.display='none')}
 function show(id){hideScreens();if(typeof closeDrawer==='function')closeDrawer();$(id).style.display='flex';$(id).scrollTop=0;if(id==='chess')sizeBoard()}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -1031,4 +1132,178 @@ tap($('tChNet'),()=>{$('roomCode').textContent='';netStat('');$('diag').style.di
 tap($('tQuick'),quickMatch);tap($('tRoom'),createRoom);tap($('joinGo'),joinRoom);
 tap($('netBack'),()=>{netReset();show('chMenu')});
 sizeBoard();
+
+/* ===================== MAL-MEISTER (1x1-Quiz) ===================== */
+const MM_LV=[
+ {n:'Küken',e:'🐣',base:10,T:10,ch:true,d:'Reihen 1 · 2 · 5 · 10 – Antwort antippen'},
+ {n:'Fuchs',e:'🦊',base:15,T:9,ch:true,d:'Alle Reihen bis 10 – auch „7 × ? = 56“'},
+ {n:'Tiger',e:'🐯',base:20,T:8,ch:false,d:'Bis 12 × 12 und Division – Zahl eintippen'},
+ {n:'Drache',e:'🐲',base:30,T:7,ch:false,d:'Große Aufgaben wie 14 × 6 – Lücken und Division'}];
+const MM_MODES=[['run','🏁 Runde','20 Aufgaben'],['blitz','⚡ Blitz','60 Sekunden'],['duel','👥 Duell','2 Spieler abwechselnd']];
+const MM_OK=['Richtig!','Genial!','Rechenprofi!','Volltreffer!','Mathe-Magie ✨','Sauber gerechnet!','Weiter so!'];
+const MM_FAST=['⚡ Turbo!','🚀 Rakete!','Blitzschnell!','Schneller als der Schall!','Wow, so flink!'];
+const MM_BAD=['Hoppla!','Nicht ganz – weiter!','Aua! Die nächste klappt!','Fast! Üben macht den Meister.','Autsch – Punkte weg!'];
+const MM_TIME=['Zeit abgelaufen ⏰','Zu langsam – die Schnecke gewinnt 🐌','Tick-Tack – vorbei!'];
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[Math.floor(Math.random()*a.length)];
+let MMC={lv:1,mode:'run',tabs:[]};try{Object.assign(MMC,JSON.parse(localStorage.getItem('mmcfg')||'{}'))}catch(e){}
+let MMHS={};try{MMHS=JSON.parse(localStorage.getItem('mmhs')||'{}')}catch(e){}
+let mmMute=false;try{mmMute=localStorage.getItem('mmmute')==='1'}catch(e){}
+const mm={on:false,tok:0,lv:0,mode:'run',tabs:[],N:20,idx:0,P:[],cur:0,q:null,qt:0,gt:60,freeze:0,fz:false,j2:false,answered:false,wrongs:[],lastWrongs:[],seen:new Set(),last:performance.now(),input:'',hintTxt:'',half:false,practice:null};
+function mmSave(){try{localStorage.setItem('mmcfg',JSON.stringify(MMC))}catch(e){}}
+let AC=null;
+function tone(f,d,type,vol,at){const t=AC.currentTime+at,o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02)}
+function sfx(k){if(mmMute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();
+ if(k==='ok'){tone(660,.12,'triangle',.18,0);tone(880,.16,'triangle',.18,.09)}
+ else if(k==='fast'){tone(660,.1,'triangle',.18,0);tone(880,.1,'triangle',.18,.08);tone(1320,.2,'triangle',.18,.16)}
+ else if(k==='bad'){tone(200,.25,'sawtooth',.14,0);tone(150,.3,'sawtooth',.14,.12)}
+ else if(k==='end'){[523,659,784,1047].forEach((f,i)=>tone(f,.25,'triangle',.18,i*.13))}}catch(e){}}
+function mmSnd(){$('mmSnd').textContent=mmMute?'🔇':'🔊'}
+
+function mmQuestion(L,tabs){
+ let out=null;
+ for(let k=0;k<40;k++){
+  let a,b,type;
+  if(L===0){a=pick([1,2,5,10]);b=ri(1,10);type='mul'}
+  else if(L===1){a=ri(2,10);b=ri(1,10);type=Math.random()<.3?'rev':'mul'}
+  else if(L===2){a=ri(2,12);b=ri(2,12);type=pick(['mul','mul','rev','div'])}
+  else{const r=Math.random();if(r<.4){a=ri(11,25);b=ri(3,9);type='mul'}else if(r<.7){a=ri(6,12);b=ri(6,12);type='div'}else{a=ri(6,12);b=ri(6,12);type='rev'}}
+  if(tabs.length){a=pick(tabs);b=ri(L>=2?2:1,L>=2?12:10);if(L===0)type='mul'}
+  if(type!=='mul'&&a<2){type='mul'}
+  let q,ans,key;
+  if(type==='mul'){q=(Math.random()<.5?`${a} × ${b}`:`${b} × ${a}`)+' = ?';ans=a*b;key='m'+Math.min(a,b)+'_'+Math.max(a,b)}
+  else if(type==='rev'){ans=b;q=Math.random()<.5?`${a} × ? = ${a*b}`:`? × ${a} = ${a*b}`;key='r'+a+'_'+b}
+  else{ans=b;q=`${a*b} ÷ ${a} = ?`;key='d'+a+'_'+b}
+  out={q,ans,key,a,b,type};
+  if(!mm.seen.has(key))break}
+ return out}
+function mmChoices(qq){const ans=qq.ans,s=new Set();
+ const c=shuf([ans+qq.a,ans-qq.a,ans+qq.b,ans-qq.b,ans+1,ans-1,ans+10,ans-10,ans+2,ans-2,ans+qq.a+qq.b]);
+ for(const x of c){if(x>0&&x!==ans&&s.size<3)s.add(x)}
+ let t=0;while(s.size<3&&t++<100){const x=Math.max(1,ans+ri(-6,6));if(x!==ans)s.add(x)}
+ return shuf([ans,...s])}
+
+function mmMenuRender(){
+ const L=$('mmLvs');L.innerHTML='';
+ MM_LV.forEach((lv,i)=>{const d=document.createElement('div');d.className='mmLv'+(MMC.lv===i?' sel':'');
+  const hs=MMC.mode==='duel'?'':(MMHS[i+'-'+MMC.mode]?'🏆 '+MMHS[i+'-'+MMC.mode]:'kein Rekord');
+  d.innerHTML=`<span class="mmE">${lv.e}</span><span class="mmT"><b>Stufe ${i+1}: ${lv.n}</b><small>${lv.d}</small></span><span class="mmHS">${hs}</span>`;
+  tap(d,()=>{MMC.lv=i;mmSave();mmMenuRender()});L.appendChild(d)});
+ const M=$('mmModes');M.innerHTML='';
+ MM_MODES.forEach(m=>{const b=document.createElement('button');b.className='mmM'+(MMC.mode===m[0]?' sel':'');b.innerHTML=`${m[1]}<small>${m[2]}</small>`;tap(b,()=>{MMC.mode=m[0];mmSave();mmMenuRender()});M.appendChild(b)});
+ const C=$('mmChips');C.innerHTML='';
+ for(let t=2;t<=12;t++){const b=document.createElement('button');b.className='mmChip'+(MMC.tabs.includes(t)?' sel':'');b.textContent=t+'er';
+  tap(b,()=>{const i=MMC.tabs.indexOf(t);if(i>=0)MMC.tabs.splice(i,1);else MMC.tabs.push(t);mmSave();mmMenuRender()});C.appendChild(b)}
+ $('mmTabsInfo').textContent=MMC.tabs.length?'Geübt wird nur: '+MMC.tabs.slice().sort((a,b)=>a-b).join(', ')+'er-Reihe':'Keine Auswahl = alle Reihen der Stufe';
+ $('mmNames').style.display=MMC.mode==='duel'?'block':'none'}
+function mmOpen(){mmMenuRender();show('mmMenu')}
+tap($('tMM'),mmOpen);
+tap($('mmBack'),()=>show('mainMenu'));
+tap($('mmGo'),()=>mmStart(null));
+
+function mmStart(prac){
+ mm.tok++;mm.lv=MMC.lv;mm.mode=prac?'run':MMC.mode;mm.tabs=MMC.tabs.slice();mm.practice=prac||null;
+ mm.N=mm.mode==='blitz'?99999:(prac?prac.length:20);mm.idx=0;mm.gt=60;mm.wrongs=[];mm.seen=new Set();mm.cur=0;
+ const n1=($('mm1').value.trim()||'Spieler 1'),n2=($('mm2').value.trim()||'Spieler 2');
+ const mkP=n=>({name:n,score:0,streak:0,best:0,right:0,wrong:0,time:0,jk:{fz:2,hint:2}});
+ mm.P=mm.mode==='duel'?[mkP(n1),mkP(n2===n1?n2+' (2)':n2)]:[mkP('Du')];
+ mm.on=true;mmSnd();show('mm');mmNext()}
+function mmNext(){
+ if(!mm.on)return;
+ if(mm.mode==='blitz'?mm.gt<=0:mm.idx>=mm.N){mmEnd();return}
+ mm.cur=mm.mode==='duel'?mm.idx%2:0;
+ const lv=MM_LV[mm.lv],p=mm.P[mm.cur];
+ mm.q=mm.practice?mm.practice[mm.idx]:mmQuestion(mm.lv,mm.tabs);
+ mm.seen.add(mm.q.key);if(mm.seen.size>60)mm.seen.clear();
+ mm.qt=0;mm.freeze=0;mm.fz=false;mm.j2=false;mm.answered=false;mm.input='';mm.hintTxt='';mm.half=false;
+ $('mmQ').textContent=mm.q.q;$('mmQ').className='';
+ const A=$('mmAns');A.innerHTML='';
+ if(lv.ch){const g=document.createElement('div');g.className='mmGrid';
+  mmChoices(mm.q).forEach(v=>{const b=document.createElement('button');b.className='mmc';b.textContent=v;b.dataset.v=v;fast(b,()=>mmAnswer(v));g.appendChild(b)});A.appendChild(g)}
+ else{const d=document.createElement('div');d.id='mmIn';A.appendChild(d);
+  const pad=document.createElement('div');pad.className='mmpad';
+  ['1','2','3','4','5','6','7','8','9','b','0','ok'].forEach(k=>{const b=document.createElement('button');b.className='mmk'+(k==='ok'?' ok':'');b.textContent=k==='b'?'⌫':k==='ok'?'OK':k;fast(b,()=>mmKey(k));pad.appendChild(b)});A.appendChild(pad);mmInDraw()}
+ $('mmMas').textContent='🤔';$('mmSay').textContent=mm.mode==='duel'?`${p.name} ist dran!`:(mm.idx===0?'Los geht’s! Je schneller, desto mehr Punkte.':'');
+ $('mmJ2').textContent=lv.ch?'✂️ 50:50':'💡 Tipp';
+ mm.last=performance.now();mmDraw()}
+function mmKey(k){if(mm.answered||!mm.on)return;
+ if(k==='b')mm.input=mm.input.slice(0,-1);
+ else if(k==='ok'){if(mm.input!=='')mmAnswer(parseInt(mm.input,10));return}
+ else if(mm.input.length<4)mm.input+=k;
+ mmInDraw()}
+function mmInDraw(){const d=$('mmIn');if(!d)return;d.textContent=mm.input!==''?mm.input:(mm.hintTxt||'?');d.className=mm.input===''?'ph':''}
+function mmJoker(kind){if(mm.answered||!mm.on)return;const p=mm.P[mm.cur],lv=MM_LV[mm.lv];
+ if(kind==='fz'){if(p.jk.fz<=0||mm.fz)return;p.jk.fz--;mm.fz=true;mm.freeze=5;mm.half=true;$('mmSay').textContent='❄️ Zeit eingefroren – halbe Punkte!'}
+ else{if(p.jk.hint<=0||mm.j2)return;mm.j2=true;p.jk.hint--;mm.half=true;
+  if(lv.ch){const wrong=[...document.querySelectorAll('#mmAns .mmc')].filter(b=>+b.dataset.v!==mm.q.ans);shuf(wrong).slice(0,2).forEach(b=>{b.disabled=true;b.classList.add('gone')});$('mmSay').textContent='✂️ Zwei Antworten weg – halbe Punkte!'}
+  else{const s=String(mm.q.ans);mm.hintTxt=s[0]+'_'.repeat(s.length-1);mmInDraw();$('mmSay').textContent='💡 Tipp: '+s.length+'-stellig – halbe Punkte!'}}
+ mmDraw()}
+fast($('mmJ1'),()=>mmJoker('fz'));fast($('mmJ2'),()=>mmJoker('hint'));
+function mmPop(t,good){const e=$('mmPop');e.textContent=t;e.className='';void e.offsetWidth;e.className=good?'pg':'pb'}
+function mmAnswer(v,timeout){
+ if(mm.answered||!mm.on)return;mm.answered=true;
+ const p=mm.P[mm.cur],lv=MM_LV[mm.lv],q=mm.q,ok=!timeout&&v===q.ans,t=mm.qt,tok=mm.tok;
+ let say='',mas='😄';
+ if(ok){const f=Math.max(0,1-t/lv.T),mult=1+.25*Math.min(4,Math.floor(p.streak/3));
+  const pts=Math.round(lv.base*(1+2*f)*mult*(mm.half?.5:1));
+  p.score+=pts;p.streak++;p.best=Math.max(p.best,p.streak);p.right++;p.time+=t;
+  const fastA=f>=.7;say=(fastA?pick(MM_FAST):pick(MM_OK))+(p.streak>=3?` 🔥 Serie ${p.streak}`:'');mas=fastA?'🤩':'😄';
+  mmPop('+'+pts,true);sfx(p.streak>=3||fastA?'fast':'ok')}
+ else{const pen=Math.round(lv.base*.6);p.score=Math.max(0,p.score-pen);p.streak=0;p.wrong++;mm.wrongs.push(q);
+  say=timeout?pick(MM_TIME):pick(MM_BAD);mas=timeout?'🥵':'😵';mmPop('−'+pen,false);sfx('bad')}
+ mm.idx++;
+ document.querySelectorAll('#mmAns .mmc').forEach(b=>{b.disabled=true;if(+b.dataset.v===q.ans)b.classList.add('good');else if(!ok&&+b.dataset.v===v)b.classList.add('bad')});
+ const d=$('mmIn');if(d){d.textContent=ok?String(v):((timeout||mm.input==='')?'–':mm.input)+'  →  '+q.ans;d.className=ok?'okk':'bad'}
+ $('mmQ').textContent=q.q.replace('?',q.ans);$('mmQ').className=ok?'okk':'bad';
+ $('mmMas').textContent=mas;$('mmSay').textContent=say;
+ const m=$('mmMas');m.className='';void m.offsetWidth;m.className=ok?'bounce':'shake';
+ mmDraw();
+ setTimeout(()=>{if(tok===mm.tok)mmNext()},ok?750:1700)}
+function mmDraw(){if(!mm.on)return;const lv=MM_LV[mm.lv],p=mm.P[mm.cur];
+ $('mmScore').textContent=p.score;
+ const mult=1+.25*Math.min(4,Math.floor(p.streak/3));
+ let info=mm.mode==='blitz'?`⏱ ${Math.ceil(mm.gt)} s`:`Aufgabe ${Math.min(mm.idx+1,mm.N)}/${mm.N}`;
+ if(mm.mode==='duel')info=`${mm.P[0].name}: ${mm.P[0].score} · ${mm.P[1].name}: ${mm.P[1].score} · `+info;
+ if(p.streak>=3)info+=` · 🔥 Serie ${p.streak} (×${mult.toFixed(2).replace(/0$/,'')})`;
+ $('mmInfo').textContent=info;
+ const f=Math.max(0,1-mm.qt/lv.T);const bar=$('mmBar');bar.style.width=(f*100)+'%';bar.style.background=f>.6?'#2ecc71':f>.3?'#f5a623':'#e74c3c';
+ $('mmBarW').classList.toggle('frz',mm.freeze>0);
+ const pr=mm.mode==='blitz'?1-mm.gt/60:Math.min(1,mm.idx/mm.N);$('mmRun').textContent=lv.e;$('mmRun').style.left=(pr*86)+'%';
+ const J1=$('mmJ1'),J2=$('mmJ2');
+ J1.textContent='❄️ Zeit-Stopp ×'+p.jk.fz;J2.textContent=(lv.ch?'✂️ 50:50 ×':'💡 Tipp ×')+p.jk.hint;
+ J1.disabled=mm.answered||p.jk.fz<=0||mm.fz;J2.disabled=mm.answered||p.jk.hint<=0||mm.j2}
+setInterval(()=>{const now=performance.now(),dt=Math.min(.1,(now-mm.last)/1000);mm.last=now;
+ if(!mm.on||document.hidden||mm.answered)return;
+ const lv=MM_LV[mm.lv];
+ if(mm.freeze>0){mm.freeze=Math.max(0,mm.freeze-dt);mmDraw();return}
+ mm.qt+=dt;
+ if(mm.mode==='blitz'){mm.gt-=dt;if(mm.gt<=0){mm.gt=0;mmEnd();return}}
+ else if(mm.qt>=lv.T){mm.qt=lv.T;mmAnswer(null,true);return}
+ mmDraw()},50);
+addEventListener('keydown',e=>{if(!mm.on||$('mm').style.display==='none')return;
+ if(/^\d$/.test(e.key))mmKey(e.key);else if(e.key==='Backspace')mmKey('b');else if(e.key==='Enter')mmKey('ok')});
+tap($('mmX'),()=>{if(mm.on&&!confirm('Spiel beenden?'))return;mm.on=false;mm.tok++;mmOpen()});
+fast($('mmSnd'),()=>{mmMute=!mmMute;try{localStorage.setItem('mmmute',mmMute?'1':'0')}catch(e){}mmSnd();sfx('ok')});
+
+function mmEnd(){
+ if(!mm.on)return;mm.on=false;mm.tok++;sfx('end');
+ mm.lastWrongs=mm.wrongs.slice();
+ const lv=MM_LV[mm.lv];let h='';
+ const wl=(()=>{const seen=new Set(),o=[];for(const q of mm.lastWrongs){if(!seen.has(q.key)){seen.add(q.key);o.push(q)}}return o})();
+ if(mm.mode==='duel'){const [a,b]=mm.P;const win=a.score===b.score?null:(a.score>b.score?a:b);
+  h+=`<div class="mmBig">${win?'🏆 '+esc(win.name)+' gewinnt!':'🤝 Unentschieden!'}</div>`;
+  for(const p of mm.P)h+=`<div class="mmRow"><b>${esc(p.name)}</b><span>${p.score} Punkte</span><small>${p.right} richtig · ${p.wrong} falsch · beste Serie ${p.best}</small></div>`}
+ else{const p=mm.P[0],tot=p.right+p.wrong,acc=tot?Math.round(p.right/tot*100):0,stars=tot<3?0:acc>=95?3:acc>=80?2:acc>=50?1:0;
+  const key=mm.lv+'-'+mm.mode;let rec='';
+  if(!mm.practice&&p.score>0&&p.score>(MMHS[key]||0)){MMHS[key]=p.score;try{localStorage.setItem('mmhs',JSON.stringify(MMHS))}catch(e){}rec='<div class="mmRec">🏆 Neuer Rekord!</div>'}
+  const txt=['Üben, üben, üben – du schaffst das! 💪','Guter Start! 🙂','Super gerechnet! 😃','Rechen-Genie! 🧠✨'][stars];
+  h+=`<div class="mmBig">${p.score} <small>Punkte</small></div><div class="mmStars">${'⭐'.repeat(stars)}${'☆'.repeat(3-stars)}</div>${rec}<div class="mmTxt">${lv.e} ${txt}</div>`;
+  h+=`<div class="mmRow"><span>✅ richtig</span><b>${p.right} von ${tot}</b></div><div class="mmRow"><span>🎯 Genauigkeit</span><b>${acc} %</b></div><div class="mmRow"><span>⏱ Ø Zeit pro richtiger Antwort</span><b>${p.right?(p.time/p.right).toFixed(1).replace('.',','):'–'} s</b></div><div class="mmRow"><span>🔥 Beste Serie</span><b>${p.best}</b></div>`}
+ if(wl.length)h+=`<div class="mmWr"><b>Das war noch knifflig:</b><br>${wl.slice(0,8).map(q=>esc(q.q.replace('?',q.ans))).join(' &nbsp;·&nbsp; ')}</div>`;
+ $('mmEndBody').innerHTML=h;
+ $('mmFix').style.display=(wl.length&&mm.mode!=='duel')?'':'none';
+ mm.fixList=wl;show('mmEnd')}
+tap($('mmAgain'),()=>mmStart(null));
+tap($('mmFix'),()=>mmStart(shuf(mm.fixList||[])));
+tap($('mmChg'),mmOpen);
+tap($('mmHome'),()=>show('mainMenu'));
 </script></body></html>
